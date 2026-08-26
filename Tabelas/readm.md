@@ -1,36 +1,23 @@
-# Banco de Dados Bancário
+01-Levantamento-Requisitos/
 
-## Sobre o Projeto
-Descrição do problema e objetivo.
+02-Modelagem/
+  Modelo_Conceitual.png
+  Modelo_Logico.png
 
-## Tecnologias
-- MySQL
-- SQL
-- Visual Paradigm
-- Power BI
-- NotebookLM
-- GitHub
+03-SQL/
+ Criacao_Tabelas.sql
+ Chaves_Estrangeiras.sql
+ Insercao_Dados.sql
+ banco_bancario.sql
 
-## Estrutura do Projeto
-Explicação das pastas.
+04-Documentacao/
+  Documentacao.pdf
+ Dicionario_Dados.pdf
 
-## Modelagem
-Modelo conceitual e modelo lógico.
-
-## Banco de Dados
-Tabelas e relacionamentos.
-
-## Dashboard Power BI
-Imagens e principais indicadores.
-
-## Consultas SQL
-Exemplos das perguntas de negócio respondidas.
-
-## Documentação
-Link para documentação e dicionário de dados.
-
-## Aprendizados
-O que foi desenvolvido durante o projeto.
-
-## Melhorias Futuras
-O que poderia ser implementado posteriormente.
+05-PowerBI/
+ Dashboard_Banco_Bancario.pbix
+ Imagens/
+ visao_geral.png
+ clientes_contas.png
+ emprestimos.png
+ colaboradores.png
